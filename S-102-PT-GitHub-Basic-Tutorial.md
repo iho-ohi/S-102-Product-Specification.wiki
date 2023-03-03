@@ -3,7 +3,7 @@ To fully participate in the S-102 PT repository, you will need a GitHub account.
 
 # Branch structure
 
-![S-102 PT Repository Branch Structure](https://drive.google.com/file/d/1ZLlmJYP2Ug5vSExyjGCkhnti8_7Lh9-U/view?usp=sharing)
+![S-102 PT Repository Branch Structure](https://user-images.githubusercontent.com/31776042/222794493-ab598219-ae86-40cc-a058-6fc66e1c4b13.png)
 _Figure 1 - Diagram of the branch structure of our repository_
 
 * Our repo has **main** and **Developing** branches. Work currently in progress goes in the **Developing** branch.
@@ -15,11 +15,12 @@ _Figure 1 - Diagram of the branch structure of our repository_
     - **document.adoc** -- This document is a simple .adoc preview to stitch together the entire specification. If a file is added, deleted, or renamed in the **sections** folder, the links in this document must change accordingly.
 
 # Viewing and editing content
+
 * In the **sections** folder, click on a filename to show the partially rendered document.
     - See [04-data_content_struct.adoc](https://github.com/iho-ohi/S-102-Product-Specification/blob/Developing/sources/2.2.0/sections/04-data_content_struct.adoc) as an example.
     - Figures will display, but clause numbers, etc., will not compute correctly until the whole specification is assembled.
 * Clicking on **Raw** shows the raw text used to encode the document.
-* Clicking on ![Edit icon](https://drive.google.com/file/d/11V0Zis1tS2V-cJ2cBz2Ys8IRwSeDGxAA/view?usp=sharing) opens a text editor for the document.
+* Clicking on ![Edit icon](https://user-images.githubusercontent.com/31776042/222794661-ab975b3b-4761-4d87-b809-a0e86fa0e5e2.png) opens a text editor for the document.
 
 # Pull requests
 * When a set of edits (to one or more files) has been finished, a collaborator will open a _Pull request_. The _Pull request_ page for our repo is [here](https://github.com/iho-ohi/S-102-Product-Specification/pulls).
@@ -44,7 +45,7 @@ _Figure 1 - Diagram of the branch structure of our repository_
 * The process will take around 6 minutes to complete. See Figure 2 below as an example of the results of the completed process.
 * Click on **Artifacts**, and download **github-pages.zip**. Proceed to Step 3.
 
-![Example of the results of the completed Build process](https://drive.google.com/file/d/1Dg4FJzLR_L2S1yVdina0unJjO-EpCVOC/view?usp=share_link)
+![Example of the results of the completed Build process](https://user-images.githubusercontent.com/31776042/222794848-e04f3262-2e6a-46ec-b95c-80b3b80288ac.png)
 _Figure 2 -- Example of the results of the completed_ Build _process_
 
 3. Step 3 ([video demo](https://drive.google.com/file/d/1TsS_eKwsbKxKTqE0vDp0mjnenACY5sSK/view?usp=share_link))
@@ -54,6 +55,7 @@ _Figure 2 -- Example of the results of the completed_ Build _process_
 
 # Generating documents -- alternate method
 * Another method for generating documents uses a locally installed instance of _Metanorma_.
+
 * Advantages:
     - Greater control over generation process
     - Neither _commit_ nor _Pull request_ necessary to generate documents
