@@ -4,7 +4,7 @@ _Editor Note: Our Project Team can benefit greatly from more effective informati
 
 _Best regards,_
 
-_Lawrence Haynes Haselmaier, Jr._
+_Lawrence Haynes Haselmaier, Jr._  
 _S-102 PT Chair_
 
 # Items of interest
