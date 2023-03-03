@@ -33,14 +33,14 @@ _Figure 1 - Diagram of the branch structure of our repository_
 * Issues are used to track and comment on items of interest. They can be found [here](https://github.com/iho-ohi/S-102-Product-Specification/issues).
 
 # Generating documents
-1. Step 1 ([video demo](https://drive.google.com/file/d/15r9J5_AgT0nK-5IzWE6YdE0GiRvwl60y/view?usp=share_link))
+## Step 1 ([video demo](https://drive.google.com/file/d/15r9J5_AgT0nK-5IzWE6YdE0GiRvwl60y/view?usp=share_link))
 * Go to the _Pull request_ from which you want to generate documents.
 * Click **Checks**.
 * If the artifact **github-pages.zip** is available for download, download it and proceed to Step 3.
     - Keep in mind that artifacts have a limited lifetime. Consequently, they may need to be regenerated in order to download them.
 * If **github-pages.zip** is not available, proceed to Step 2.
 
-2. Step 2 ([video demo](https://drive.google.com/file/d/1NQ0UWV7aTrKycREOEMH8aBSr09M51WEH/view?usp=share_link))
+## Step 2 ([video demo](https://drive.google.com/file/d/1NQ0UWV7aTrKycREOEMH8aBSr09M51WEH/view?usp=share_link))
 * If the _Build_ process has not already begun, start it by clicking **Re-run All Jobs**.
 * The process will take around 6 minutes to complete. See Figure 2 below as an example of the results of the completed process.
 * Click on **Artifacts**, and download **github-pages.zip**. Proceed to Step 3.
@@ -48,7 +48,7 @@ _Figure 1 - Diagram of the branch structure of our repository_
 ![Example of the results of the completed Build process](https://user-images.githubusercontent.com/31776042/222794848-e04f3262-2e6a-46ec-b95c-80b3b80288ac.png)
 _Figure 2 -- Example of the results of the completed_ Build _process_
 
-3. Step 3 ([video demo](https://drive.google.com/file/d/1TsS_eKwsbKxKTqE0vDp0mjnenACY5sSK/view?usp=share_link))
+## Step 3 ([video demo](https://drive.google.com/file/d/1TsS_eKwsbKxKTqE0vDp0mjnenACY5sSK/view?usp=share_link))
 * Using [7-zip](https://www.7-zip.org/download.html) or your favorite archive program, unzip **github-pages.zip**.
 * Again using _7-zip_, extract **archive.tar**.
 * Generated documents will be found in **Documents/2.2.0**.
