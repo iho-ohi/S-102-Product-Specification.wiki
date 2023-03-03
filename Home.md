@@ -9,4 +9,4 @@ _S-102 PT Chair_
 
 # Items of interest
 
-(future content will appear here)
+* [S-102 File Size Resources](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102-File-Size-Resources)
