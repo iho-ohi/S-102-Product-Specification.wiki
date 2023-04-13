@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/iho-ohi/S-102-Product-Specification/Developing/sources/2.2.0/images/figure-s102-signal-flags.png" alt="signal flags spelling out S 1 0 2" width="10%" height="10%">
+<img src="https://raw.githubusercontent.com/iho-ohi/S-102-Product-Specification/Developing/sources/2.2.0/images/figure-s102-signal-flags-swag.png" alt="signal flags spelling out S 1 0 2" width="25%" height="25%">
 
 # S-102-Product-Specification wiki
 
