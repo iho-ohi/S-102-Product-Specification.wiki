@@ -1,1 +1,1 @@
-(Because the Issue framework was better suited for this topic, it has been moved [here](https://github.com/iho-ohi/S-102-Product-Specification/issues/28). This link will remain on the wiki for a few weeks to ensure broadest access. Afterward, it will be removed.
+(Content removed as it was duplicated elsewhere)
