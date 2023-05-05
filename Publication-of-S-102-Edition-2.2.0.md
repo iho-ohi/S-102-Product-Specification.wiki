@@ -11,9 +11,5 @@ Have a great weekend!
 Best regards,
 
 Lawrence Haynes Haselmaier, Jr.
+
 S-102 PT Chair
-Hydrographic Branch Technical Lead
-NP431T
-U.S. Naval Oceanographic Office
-Phone: +1 228-688-4393
-Mobile: +1 601-569-3881
