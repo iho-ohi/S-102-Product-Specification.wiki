@@ -2,6 +2,10 @@
 
 # S-102-Product-Specification wiki
 
+## Upcoming Events
+
+* [Publication of S-102PT13 Agenda](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102PT13-Draft-Agenda-Published)
+
 ## Items of interest
 
 * [S-102 PT GitHub Basic Tutorial](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102-PT-GitHub-Basic-Tutorial)
