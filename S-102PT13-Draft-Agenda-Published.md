@@ -1,3 +1,4 @@
+(31 May 2023 -- Click [here](https://meet.goto.com/863250605) to join the meeting.)
 26 May 2023
 
 Good morning Project Team!
