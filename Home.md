@@ -8,7 +8,7 @@
 
 ## Upcoming Events
 
-* [Planning a Portrayal Catalogue Discussion](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Planning-a-Portrayal-Catalogue-Discussion)
+* [Portrayal Catalogue Discussion: 29 June 2023 from 1300 to 1500 UTC](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Portrayal-Catalogue-Discussion---29-June-2023-from-1300-to-1500-UTC)
 
 ## Items of interest
 
