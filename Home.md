@@ -2,9 +2,11 @@
 
 # S-102-Product-Specification wiki
 
-## Upcoming Events
+## Recent Events
 
-* (Minutes from S-102PT13 are coming soon)
+* [S-102PT13 Minutes Posted](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102PT13-Minutes-Posted)
+
+## Upcoming Events
 
 * [Planning a Portrayal Catalogue Discussion](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Planning-a-Portrayal-Catalogue-Discussion)
 
