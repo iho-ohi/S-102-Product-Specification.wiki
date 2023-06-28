@@ -1,6 +1,6 @@
 26 June 2023 (updated)
 
-Click [here](meet.google.com/xtv-ucuq-yen) to join the meeting.
+Click [here](https://meet.google.com/xtv-ucuq-yen) to join the meeting.
 
 Good morning Project Team!
 
