@@ -6,9 +6,9 @@
 
 * [S-102PT13 Minutes Posted](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102PT13-Minutes-Posted)
 
-## Upcoming Events
+* [Portrayal Catalogue Discussion Minutes Posted](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Portrayal-Catalogue-Discussion-Minutes-Posted)
 
-* [Portrayal Catalogue Discussion: 29 June 2023 from 1300 to 1500 UTC](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Portrayal-Catalogue-Discussion---29-June-2023-from-1300-to-1500-UTC-(updated-with-Google-Meet-info))
+## Upcoming Events
 
 ## Items of interest
 
