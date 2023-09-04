@@ -3,6 +3,7 @@
 # S-102-Product-Specification wiki
 
 ## Recent Events
+* [Draft Version with Validation Annex Available](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Draft-Validation-Annex)
 
 * [S-102PT13 Minutes Posted](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102PT13-Minutes-Posted)
 
