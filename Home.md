@@ -15,8 +15,8 @@
 * [Draft Version with Validation Annex Available](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Draft-Validation-Annex)
 
 * [S-102PT14 Agenda and Calendar Invites Posted](https://iho.int/en/s-102pt14-2023)
-* The meeting will be held 1100 to 1300 UTC on 4 September and 1100 to 1400 on 5 September.
-* The GoToMeeting link can be found [here](https://meet.goto.com/183974909).
+    * The meeting will be held 1100 to 1300 UTC on 4 September and 1100 to 1400 on 5 September.
+    * The GoToMeeting link can be found [here](https://meet.goto.com/183974909).
 
 ## Items of interest
 
