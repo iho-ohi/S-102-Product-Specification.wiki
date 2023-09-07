@@ -10,6 +10,9 @@
 
 ## Upcoming Events
 
+* [Soliciting Interest for Portrayal Catalogue Discussion 2](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Soliciting-Interest-for-Portrayal-Catalogue-Discussion-2)
+    * Please respond by COB 11 September if you would like your time preference to be considered.
+
 * [Comment Period for Issue 29 Open Through 11 September](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Comment-Period-on-Issue-29-(Through-11-September))
 
 * [Draft Version with Validation Annex Available](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Draft-Validation-Annex)
