@@ -9,3 +9,5 @@
 * [Publication of S-102 Edition 2.2.0](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Publication-of-S-102-Edition-2.2.0)
 
 * [NIWC Portrayal Catalogue Data Package Available](https://github.com/iho-ohi/S-102-Product-Specification/wiki/NIWC-Portrayal-Catalogue-Data-Package-Available)
+
+* [File Size Resources](https://github.com/iho-ohi/S-102-Product-Specification/wiki/File-Size-Resources)
