@@ -2,16 +2,6 @@
 
 # S-102-Product-Specification wiki
 
-## Recent Events
-
-* [S-102PT14 Minutes Posted](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102PT14-Minutes-Posted)
-
-* [Portrayal Catalogue Discussion Minutes Posted](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Portrayal-Catalogue-Discussion-Minutes-Posted)
-
-## Upcoming Events
-
-* [Draft Version with Validation Annex Available](https://github.com/iho-ohi/S-102-Product-Specification/wiki/Draft-Validation-Annex)
-
 ## Items of interest
 
 * [S-102 PT GitHub Basic Tutorial](https://github.com/iho-ohi/S-102-Product-Specification/wiki/S-102-PT-GitHub-Basic-Tutorial)
